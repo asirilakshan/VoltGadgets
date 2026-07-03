@@ -1,0 +1,44 @@
+<svg viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="product illustration">
+  <defs>
+    
+    <linearGradient id="grad-au1" x1="0%" y1="0%" x2="100%" y2="100%" gradientTransform="rotate(90 0.5 0.5)">
+      <stop offset="0%" stop-color="#3B0764"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <radialGradient id="glow-au1" cx="50%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    
+    <pattern id="circuit-au1" width="120" height="120" patternUnits="userSpaceOnUse">
+      <g stroke="#FFFFFF" stroke-width="2" fill="none" opacity="0.07">
+        <path d="M0 60 H40 V20 H90" />
+        <path d="M120 90 H80 V110" />
+        <circle cx="40" cy="20" r="4" fill="#FFFFFF" stroke="none" />
+        <circle cx="90" cy="20" r="4" fill="#FFFFFF" stroke="none" />
+        <circle cx="80" cy="110" r="4" fill="#FFFFFF" stroke="none" />
+      </g>
+    </pattern>
+  </defs>
+  <rect width="480" height="480" rx="40" fill="url(#grad-au1)"/>
+  <rect width="480" height="480" rx="40" fill="url(#circuit-au1)"/>
+  <rect width="480" height="480" rx="40" fill="url(#glow-au1)"/>
+  <ellipse cx="240" cy="392" rx="128" ry="20" fill="#000000" opacity="0.18"/>
+  
+  <g>
+    <g transform="translate(204,250) rotate(-18)">
+      <ellipse cx="0" cy="0" rx="26" ry="30" fill="#F5F6FA" opacity="0.55"/>
+      <rect x="18" y="-10" width="13" height="44" rx="6.5" fill="#F5F6FA" opacity="0.55"/>
+    </g>
+    <g transform="translate(252,214) rotate(-14)">
+      <ellipse cx="0" cy="0" rx="32" ry="38" fill="#F5F6FA"/>
+      <ellipse cx="0" cy="0" rx="32" ry="38" fill="none" stroke="#D8FF3F" stroke-width="2" opacity="0.55"/>
+      <path d="M-10 -10 a10 10 0 0 1 20 0 a10 6 0 0 1 -20 0" fill="#0B1120" opacity="0.85"/>
+      <rect x="22" y="-8" width="14" height="52" rx="7" fill="#F5F6FA"/>
+      <rect x="22" y="-8" width="14" height="52" rx="7" fill="none" stroke="#D8FF3F" stroke-width="1.5" opacity="0.5"/>
+      <circle cx="0" cy="-2" r="4" fill="#D8FF3F"/>
+    </g>
+    <path d="M320 200 a30 30 0 0 1 0 48" fill="none" stroke="#D8FF3F" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+    <path d="M334 188 a48 48 0 0 1 0 72" fill="none" stroke="#D8FF3F" stroke-width="5" stroke-linecap="round" opacity="0.4"/>
+  </g>
+</svg>

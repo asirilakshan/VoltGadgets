@@ -1,0 +1,36 @@
+<svg viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="product illustration">
+  <defs>
+    
+    <linearGradient id="grad-cm2" x1="0%" y1="0%" x2="100%" y2="100%" gradientTransform="rotate(90 0.5 0.5)">
+      <stop offset="0%" stop-color="#292524"/>
+      <stop offset="100%" stop-color="#78716C"/>
+    </linearGradient>
+    <radialGradient id="glow-cm2" cx="50%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    
+    <pattern id="circuit-cm2" width="120" height="120" patternUnits="userSpaceOnUse">
+      <g stroke="#FFFFFF" stroke-width="2" fill="none" opacity="0.07">
+        <path d="M0 60 H40 V20 H90" />
+        <path d="M120 90 H80 V110" />
+        <circle cx="40" cy="20" r="4" fill="#FFFFFF" stroke="none" />
+        <circle cx="90" cy="20" r="4" fill="#FFFFFF" stroke="none" />
+        <circle cx="80" cy="110" r="4" fill="#FFFFFF" stroke="none" />
+      </g>
+    </pattern>
+  </defs>
+  <rect width="480" height="480" rx="40" fill="url(#grad-cm2)"/>
+  <rect width="480" height="480" rx="40" fill="url(#circuit-cm2)"/>
+  <rect width="480" height="480" rx="40" fill="url(#glow-cm2)"/>
+  <ellipse cx="240" cy="392" rx="128" ry="20" fill="#000000" opacity="0.18"/>
+  
+  <g>
+    <rect x="160" y="170" width="160" height="140" rx="20" fill="#F5F6FA"/>
+    <rect x="160" y="170" width="160" height="140" rx="20" fill="none" stroke="#9CFF57" stroke-width="2" opacity="0.5"/>
+    <circle cx="240" cy="240" r="40" fill="#0B1120" opacity="0.9"/>
+    <circle cx="240" cy="240" r="40" fill="none" stroke="#9CFF57" stroke-width="2" opacity="0.6"/>
+    <circle cx="240" cy="240" r="20" fill="#1E293B"/>
+    <rect x="206" y="186" width="68" height="10" rx="5" fill="#9CFF57" opacity="0.8"/>
+  </g>
+</svg>

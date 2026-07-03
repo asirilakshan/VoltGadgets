@@ -1,0 +1,84 @@
+<svg viewBox="0 0 620 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="floating gadgets illustration">
+  <defs>
+    <linearGradient id="heroPhone" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E7E9F5"/>
+    </linearGradient>
+    <linearGradient id="heroLaptop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2A2A55"/>
+      <stop offset="100%" stop-color="#1B1B3A"/>
+    </linearGradient>
+    <radialGradient id="heroGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D8FF3F" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#D8FF3F" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="heroShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <circle cx="330" cy="270" r="230" fill="url(#heroGlow)"/>
+
+  <!-- circuit traces connecting the devices -->
+  <g stroke="#D8FF3F" stroke-width="2" fill="none" opacity="0.45" stroke-linecap="round">
+    <path d="M120 150 H210 V230"/>
+    <path d="M480 120 H410 V200"/>
+    <path d="M110 420 H190 V360"/>
+    <path d="M470 430 H400 V370"/>
+  </g>
+  <g fill="#D8FF3F" opacity="0.8">
+    <circle cx="120" cy="150" r="5"/>
+    <circle cx="480" cy="120" r="5"/>
+    <circle cx="110" cy="420" r="5"/>
+    <circle cx="470" cy="430" r="5"/>
+  </g>
+
+  <!-- laptop (back layer) -->
+  <g filter="url(#heroShadow)" transform="translate(150,260)">
+    <path d="M0 170 H320 L296 214 H24 Z" fill="#C9CCDE"/>
+    <rect x="22" y="0" width="276" height="172" rx="14" fill="url(#heroLaptop)"/>
+    <rect x="40" y="18" width="240" height="136" rx="6" fill="#0B1120"/>
+    <rect x="56" y="36" width="120" height="10" rx="5" fill="#D8FF3F"/>
+    <rect x="56" y="58" width="180" height="7" rx="3.5" fill="#FFFFFF" opacity="0.35"/>
+    <rect x="56" y="76" width="150" height="7" rx="3.5" fill="#FFFFFF" opacity="0.22"/>
+    <rect x="56" y="110" width="84" height="34" rx="6" fill="#D8FF3F" opacity="0.15"/>
+    <rect x="150" y="110" width="84" height="34" rx="6" fill="#FFFFFF" opacity="0.08"/>
+  </g>
+
+  <!-- smartwatch floating lower-left -->
+  <g filter="url(#heroShadow)" transform="translate(70,330)">
+    <circle cx="50" cy="50" r="50" fill="url(#heroPhone)"/>
+    <circle cx="50" cy="50" r="50" fill="none" stroke="#D8FF3F" stroke-width="2.5" opacity="0.7"/>
+    <rect x="30" y="-14" width="40" height="26" rx="9" fill="#E7E9F5"/>
+    <rect x="30" y="88" width="40" height="26" rx="9" fill="#E7E9F5"/>
+    <circle cx="50" cy="50" r="34" fill="#0B1120"/>
+    <line x1="50" y1="50" x2="50" y2="26" stroke="#D8FF3F" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="50" y1="50" x2="68" y2="58" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+  </g>
+
+  <!-- phone (front, hero element) -->
+  <g filter="url(#heroShadow)" transform="translate(330,90)">
+    <rect x="-6" y="-6" width="172" height="332" rx="34" fill="#0B1120" opacity="0.12"/>
+    <rect x="0" y="0" width="160" height="320" rx="30" fill="url(#heroPhone)"/>
+    <rect x="0" y="0" width="160" height="320" rx="30" fill="none" stroke="#D8FF3F" stroke-width="2" opacity="0.5"/>
+    <circle cx="80" cy="30" r="6" fill="#D8FF3F"/>
+    <rect x="20" y="64" width="120" height="170" rx="12" fill="#0B1120"/>
+    <rect x="36" y="86" width="60" height="9" rx="4.5" fill="#D8FF3F"/>
+    <rect x="36" y="106" width="88" height="6" rx="3" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="36" y="122" width="72" height="6" rx="3" fill="#FFFFFF" opacity="0.28"/>
+    <rect x="36" y="150" width="88" height="36" rx="8" fill="#D8FF3F" opacity="0.18"/>
+    <rect x="36" y="194" width="60" height="6" rx="3" fill="#FFFFFF" opacity="0.3"/>
+    <rect x="60" y="252" width="40" height="6" rx="3" fill="#FFFFFF" opacity="0.55"/>
+  </g>
+
+  <!-- earbuds floating top-right -->
+  <g filter="url(#heroShadow)" transform="translate(440,40)">
+    <ellipse cx="0" cy="0" rx="26" ry="30" fill="url(#heroPhone)"/>
+    <ellipse cx="0" cy="0" rx="26" ry="30" fill="none" stroke="#D8FF3F" stroke-width="2" opacity="0.6"/>
+    <ellipse cx="0" cy="2" rx="11" ry="13" fill="#0B1120" opacity="0.85"/>
+    <rect x="-6" y="26" width="12" height="36" rx="6" fill="url(#heroPhone)"/>
+    <ellipse cx="44" cy="22" rx="26" ry="30" fill="url(#heroPhone)" opacity="0.85"/>
+    <ellipse cx="44" cy="22" rx="26" ry="30" fill="none" stroke="#D8FF3F" stroke-width="2" opacity="0.5"/>
+    <ellipse cx="44" cy="24" rx="11" ry="13" fill="#0B1120" opacity="0.8"/>
+  </g>
+</svg>

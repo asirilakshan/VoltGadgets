@@ -1,0 +1,39 @@
+<svg viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="product illustration">
+  <defs>
+    
+    <linearGradient id="grad-lp1" x1="0%" y1="0%" x2="100%" y2="100%" gradientTransform="rotate(90 0.5 0.5)">
+      <stop offset="0%" stop-color="#0B1224"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+    <radialGradient id="glow-lp1" cx="50%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    
+    <pattern id="circuit-lp1" width="120" height="120" patternUnits="userSpaceOnUse">
+      <g stroke="#FFFFFF" stroke-width="2" fill="none" opacity="0.07">
+        <path d="M0 60 H40 V20 H90" />
+        <path d="M120 90 H80 V110" />
+        <circle cx="40" cy="20" r="4" fill="#FFFFFF" stroke="none" />
+        <circle cx="90" cy="20" r="4" fill="#FFFFFF" stroke="none" />
+        <circle cx="80" cy="110" r="4" fill="#FFFFFF" stroke="none" />
+      </g>
+    </pattern>
+  </defs>
+  <rect width="480" height="480" rx="40" fill="url(#grad-lp1)"/>
+  <rect width="480" height="480" rx="40" fill="url(#circuit-lp1)"/>
+  <rect width="480" height="480" rx="40" fill="url(#glow-lp1)"/>
+  <ellipse cx="240" cy="392" rx="128" ry="20" fill="#000000" opacity="0.18"/>
+  
+  <g>
+    <rect x="120" y="140" width="240" height="156" rx="14" fill="#F5F6FA"/>
+    <rect x="120" y="140" width="240" height="156" rx="14" fill="none" stroke="#D8FF3F" stroke-width="2" opacity="0.5"/>
+    <rect x="136" y="154" width="208" height="128" rx="6" fill="#0B1120" opacity="0.92"/>
+    <rect x="150" y="168" width="120" height="8" rx="4" fill="#D8FF3F"/>
+    <rect x="150" y="186" width="160" height="6" rx="3" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="150" y="200" width="140" height="6" rx="3" fill="#FFFFFF" opacity="0.3"/>
+    <path d="M90 296 H390 L368 332 H112 Z" fill="#E2E4F0"/>
+    <path d="M90 296 H390 L368 332 H112 Z" fill="none" stroke="#D8FF3F" stroke-width="1.5" opacity="0.4"/>
+    <rect x="220" y="308" width="40" height="6" rx="3" fill="#0B1120" opacity="0.25"/>
+  </g>
+</svg>
